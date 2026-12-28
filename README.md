@@ -1,57 +1,53 @@
 <pre>
-
-                         .,:;:,.                  .,:;:,.
-                       .:iI1tt1I;.              .;I1tt1Ii:.
-                      :i1tfjfftt1I:            :I1ttffjt1i:
-                     ;I1tfjrrrjft1I;          ;I1tfjrrrjft1I;
-                     i1tfj/|\\rjft1i          i1tfjr/|\rjft1i
-                     I1tfj/::\rjft1I          I1tfjr/::\jft1I
-                     I1tfj|..|rjft1I          I1tfjr|..|jft1I
-                     i1tfj|..|rjft1i          i1tfjr|..|jft1i
-                     ;1tfj|..|rjft1;          ;1tfjr|..|jft1;
-                      I1tf\::/jft1I            I1tfj\::/ft1I
-                      :I1tf\;/ft1I:            :I1tf\;/ft1I:
-                       ;I1tt1tt1I;              ;I1tt1tt1I;
-                        :I1ttt1I:                :I1ttt1I:
-                         ;I1t1I;                  ;I1t1I;
-                          i1t1i                    i1t1i
-                          :I1I:                    :I1I:
-                           I1I    .,:;iiIIii;:,.    I1I
-                           ;I1;.:iI1tttttttt1Ii:.;1I;
-                         .:iI1ttffjjjjjjjjjjfftt1Ii:.
-                       .;I1tfjjrrr////////rrrjjft1I;.
-                     .:I1tfjr//|\\||||||||//|\\rjft1I:.
-                    ;I1tfjr/|\\\::::::::::///|\rjft1I;
-                   i1tfjr/|\\:.            .://|\rjft1i
-                  I1tfjr/|:.    .:;iiii;:.    .:|\rjft1I
-                 ;1tfjr/:.   .;I1fjjjjf1I;.   .:\rjft1;
-                 i1tfj/:   .;I1j#@@@@#j1I;.   :\jft1i
-                .I1tfj|   :I1j#@@@%@@@#j1I:   |jft1I.
-                :I1tfj|   ;I1j#@@. @@@#j1I;   |jft1I:
-                ;I1tfjr:   :I1j#@@@@#j1I:   :rjft1I;
-                iI1tfjjr;.   ':;iiii;:'   .;rjjft1Ii
-                I1tfjjrr/|:.            .:|\rrjjft1I
-               .I1tfjr/|:.    .:;;;;:.    .:|\rjft1I.
-              .:I1tfj/:.   .;I1tffft1I;.   .:\jft1I:.
-            .:iI1tfjr|.   :I1tffjjjfft1I:   .|rjft1Ii:.
-          .;I1tfjjrr/|.    ';I1tfff1I;'    .|\rrjjft1I;.
-       .,:iI1tfjjrr/|:.       ':I:'       .:|\rrjjft1Ii:,.
-   ----::::;;;;;iiI1tfj/;.      |      .;\jft1Iii;;;;;::::----
-      -----::::;;;;iiI1tfj/;.___Y___.;\jft1Iii;;;;::::-----
-          ----::::;;;;iiI1tfjjr/ \rjjft1Iii;;;;::::----
-                 .:;iI1tfjjrr/| | |\rrjjft1Ii;:.
-                .:I1tfjjrr/|\\\___///|\rrjjft1I:.
-               .;I1tfjjrr/|\\::::::///|\rrjjft1I;.
-              .:I1tfjjrr/|\\::::::::///|\rrjjft1I:.
-             .;I1tfjjrr/|\\::::::::::///|\rrjjft1I;.
-            .:I1tfjjrr/|\\::::::::::::///|\rrjjft1I:.
-            ;I1tfjjrr/|\\::::::::::::::///|\rrjjft1I;
-            iI1tfjjrr/|\\::::::::::::::///|\rrjjft1Ii
-             :;iI1tfjjrr/|\\::::::::///|\rrjjft1Ii;:
-                ':;iI1tfjjrr/|\\///|\rrjjft1Ii;:'
-                    ':;iiI11ttfffftt11Iii;:'
-                              E * N K I
-
+ ....,,,:;;rssssssXXXAA222255355255222AXXXXsrrsr:rsri;:;sr:::,.
+  .,,,::ii;rsssrsXXXXAAA22255533522222AXXXXsiiXA3MMMhhA;::::,.   .
+  ,,,:;;;;issrsssXXXXAAA25533355533252AAAXrX3GSGM32AA2hA:::,.... ..
+,:.,.,:;;irssssssXAAAA25235535hS#99Sh22AXAM##G32AA2XXsXA;:::,..
+:;..,::;irrsXXssXXXA2A2225353G9B99##H5AA2GBSh352AAAXXsXs:,,::,. 
+...,:;;iiissXXssXAAA22225333H9B999#SHh3H99Hh332XXXXXAXXi:,,,,:,.
+.,..:::iirsXXXXssA222555333M9BB99###SG9B9GM335AAXXXAAXX;,:::.. ..
+ ,,,,:;irssAXXAAAA25533hhMHGBBB99####BB9SHh332AXXXXXXAr:,,.,.....
+..::::;irsAXsXAA52533MHG#999BBBB&amp;BBBBB9SGHh355AAXXXXAs,,,,:,,....
+,::,:;irssXsXAAA233MG9B&amp;&amp;&amp;&amp;&amp;&amp;&amp;&amp;&amp;&amp;BBBB9SGM3h352XXXXAAs:,,,:,:,..,,.
+,::,:;rrsssXXsA25hS9&amp;&amp;&amp;&amp;&amp;&amp;&amp;&amp;&amp;BBB99####GHMhh32A2AAAAs;::.,,,,,,..
+..:;;irssXXXXX25M9@@@@&amp;&amp;&amp;BB9###SSSSSGHHHMMh52222AAr:,,,,,,,.,,:,
+,.,;iirsAssXXA5hS&amp;@&amp;@&amp;&amp;B9#SSGMMHHHMMMhMhhh52222AAAs;::,.,,,,,..
+;:::;iissrsXA22MB&amp;&amp;&amp;B9#SGHM5ssriX5335555555222AA25Ar:,,,..,,.
+:,;;iirrssXX2A5#&amp;&amp;&amp;B#SGHMhA,.i;  :XXXAA2222AAAA255Ai:,,;::;:,,,,..
+.,::irsXssXX22S&amp;&amp;&amp;B#SGHMh3r      r52555555555225332rii;:::::,....
+,,,::issXAA22S&amp;9#SSHHMMhhh35AsrsA53hhhh3333553353hh5r;:::....,,,
+.,:;:;issXA2hBSh53h333333hMGHMhhhhhhh3hhh35555225335Ai,,,:::::,..,,.
+.,:;rrrrrX23GB3X22225535253hh3333333hh33333552223MGGHh3AXri;::,,,..
+:;;irrssXA25M#h2AXA2AA22AA22555555555552553525255MS99B99SH3Asr;,..
+,:iirsXXsXX2hHM3522AA2AAAAAA222222AA22222222255553hG###9999#SM2r:.,,.,,,.
+:;irsriiXsX23h3HSH3522AXAAAXAAAXXAAAAA2AAAAAA255553hHGSSSSSSSSSM5Xi,,,..
+::;irrsXrXAA523SBBGM552AAAXXXXXXsXXXXXXXXAAAA2222533hMMMHGHHHGSSGH3X, .
+iirrsXXsXAsAX2M#B9SHh322AAAssXXXssssXAXA222222222555333hhMMhhMMHGGGM2i,
+ii;i;iirXssXX3GBB#SHMh35222XXXXXXXXAA222252255222222225333hh33hMMMMHM5s:..
+::;i;iiirXAX2M#BB#SHMh33552222AAAAA2222522522222AA2222255533355533hhhM3Ar,
+:;ssi;irrXAA5H#BB9SHMh333552222252222222A222AAA22222222555555522255555332:
+;;;iiiirssss5G#BB9SGHh33522AAAAA222AAAAAAA22AAAAAAAAAAA2255522222222222552r.
+ii;;irrrrrssAM#9B9SGMh3552AAAAXXAAAAXXAAAAAAXAXXXXXXXAAAAAAAAAAAAA22222222A;
+rr;;iiirrirXA3G#9#SGMMh55222AAAXXXXAXXXsXXXXXXXXXXXXXXAAAXXXXXXXAAAAA2AAAAAs,
+riirsi:iXXA525H#9#SGMh335222AAXXXXsXXXsssXXssssXXXXssXXXXXXXXXsXXXXsssXXssXr:
+ssriiiiisAAX23HS#9SGHh35222AAAXXXXXXXXssssssssrssrsssXXssXXssXssssXssrrssrssi.
+:ii;;;i;;rXssA5H#9SGHM3552AAAAAXssXssssrrssssrrrrrrssssssXssssXsXXXXsrrrrrrri, .
+;irriirrsrrriAMGS#SGHM3352AAXXXXXXssrrrrssrirrrrirrrrrrsssXsssssssrrrrriii;;;,,
+rrrsXsrAArrrsAAMGGSSHMh352AAAXAXXXsrrrrrriiriiiiiiiiirrrssrsrrrrrrrririiiiiii;,
+2risXAAXsrrXXAA2MHSSHh3352AAXXXXssrrrrrriiiiri;;iiii;irrrriiiiiiiirriii;;:;;i;,.
+2XXXrA52A2XsXX25hHSGHMh3522AXssssssrrrrriii;ii;;:;;;iiiiiiiiii;;;;;;;;::::::::
+sXssAssA22riX5322MMHHMh3522AXsrssrssrriiii;;;;;;:;;::;iiii;;ii;;;::::,,,,:::;:.
+;rXsAsX5AsrsXXsA525HHHh32AAXXsrrirrrrii;;;;;;:::::;::;;;;;;:::::;::,,,,::,,,;rs;
+ArsXXhhAsAA5M353333MHHM35AXsssrrrrrrii;:;;::,,,,,:::;;::;::::::,::,,.,,,,,,,:;i,
+A552A5332A2As535XA3hMMh35AssrrrsXssrri;;;;:,.  ..,::::,,,,:,,,,,,,,,,.... .,::,
+5232irrrii;;;s5hM3533MH32XssiisAXsssrii;;:,.    ..,,,:...,,,....... ..      .
+AXssssssXAXsAhMAXAsXhGH32Xsri;sXXssrr;:,,.    ....,,,,,,.   ..
+rssrXrirXAAAAA2X:shGSHM5AXri,iAAAXsri;:,.      .,:,,,,,...
+rsriXri;sr;s2XXArXMM52AXri::rXAAXsrri;;.     .:;rri;::::,...
+;i;;;rririi;irsrrXXr:,.,.. rAXsri;ii;:,      ;;irr;::;:::,.
+isXr;issAXsrrsr:is;: ..    :;,.   .          .,:;;:::,...
+,is:,;sXsAssriXiir;::,  .
+,ri:::rXsXssrirr;i::;.,,,
 </pre>
 <h1 align="center">E*NKI</h1>
 <p align="center"><strong>Independent AI Builder · Agentic Systems · Digital Sovereignty</strong></p>
