@@ -1,3 +1,38 @@
+<pre>
+                         .-"""-.             .-"""-.
+                       .'  .::. '.         .' .::.  '.
+                      /   :;;;;:  \       /  :;;;;:   \
+                     /   .;::::;.  \     /  .;::::;.   \
+                    ;    :;....;:   ;   ;   :;....;:    ;
+                    |    :;....;:   |   |   :;....;:    |
+                    |    :;....;:   |   |   :;....;:    |
+                    ;     ;:..:;    ;   ;    ;:..:;     ;
+                     \     '::'    /     \    '::'     /
+                      \           /       \           /
+                       \         /         \         /
+                        '.      /           \      .'
+                          \    /             \    /
+                       .---'--'---------------'--'---.
+                    .-'   .   .   .   .   .   .   .   '-.
+                  .'   .     .     .     .     .     .   '.
+                 /   .    .-"""-.         .-"""-.    .    \
+                ;   .    /  .-.  \       /  .-.  \    .    ;
+                |       |  ( @ )  |     |  ( @ )  |        |
+                |   .    \  '-'  /       \  '-'  /    .    |
+                ;     .   '-...-'    .    '-...-'   .      ;
+          ------ \  .      .       .:::.       .      .   / ------
+            ------'.    .     .   (_____)   .     .     .'------
+               -----'-.      .      \ /      .       .-'-----
+                      /'-.           Y           .-'\
+                     /    '---.___________.---'      \
+                    ;      .    .    .    .    .      ;
+                    |    .    .    .    .    .    .   |
+                    ;      .    .    .    .    .      ;
+                     \   .    .    .    .    .    .  /
+                      '.       .    .    .         .'
+                        '-._____________________.-'
+                                  E * N K I
+</pre>
 <h1 align="center">E*NKI</h1>
 <p align="center"><strong>Independent AI Builder · Agentic Systems · Digital Sovereignty</strong></p>
 <p align="center">Switzerland / Open-source AI / Real-world engineering</p>
@@ -44,6 +79,10 @@ These are dated validation records, not claims of production readiness or indepe
 
 [Engineering case studies](portfolio/engineering.md)
 
+## Agentic systems research
+
+My current research focuses on portable agent profiles, bounded context loading, persistent knowledge, skill-library diagnostics and separating model proposals from execution authority. I explore these problems through real-world use of Hermes Agent and experimental tooling.
+
 ## Research interests
 
 - Portable agent identities, context engineering and skill lifecycle management
@@ -63,6 +102,6 @@ My workflow combines AI-assisted development with architecture, integration, rev
 
 I follow and build with the [Nous Research](https://github.com/NousResearch) ecosystem.
 
-**Open to remote collaborations in agentic AI, developer tooling, integrations and open-source ecosystems.**
+**Open to paid, flexible remote collaborations in agentic AI, developer tooling, integrations and open-source ecosystems. Based in Switzerland.**
 
 > Intelligence should expand human autonomy, not create new dependencies.
