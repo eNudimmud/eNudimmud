@@ -1,37 +1,57 @@
 <pre>
-                         .-"""-.             .-"""-.
-                       .'  .::. '.         .' .::.  '.
-                      /   :;;;;:  \       /  :;;;;:   \
-                     /   .;::::;.  \     /  .;::::;.   \
-                    ;    :;....;:   ;   ;   :;....;:    ;
-                    |    :;....;:   |   |   :;....;:    |
-                    |    :;....;:   |   |   :;....;:    |
-                    ;     ;:..:;    ;   ;    ;:..:;     ;
-                     \     '::'    /     \    '::'     /
-                      \           /       \           /
-                       \         /         \         /
-                        '.      /           \      .'
-                          \    /             \    /
-                       .---'--'---------------'--'---.
-                    .-'   .   .   .   .   .   .   .   '-.
-                  .'   .     .     .     .     .     .   '.
-                 /   .    .-"""-.         .-"""-.    .    \
-                ;   .    /  .-.  \       /  .-.  \    .    ;
-                |       |  ( @ )  |     |  ( @ )  |        |
-                |   .    \  '-'  /       \  '-'  /    .    |
-                ;     .   '-...-'    .    '-...-'   .      ;
-          ------ \  .      .       .:::.       .      .   / ------
-            ------'.    .     .   (_____)   .     .     .'------
-               -----'-.      .      \ /      .       .-'-----
-                      /'-.           Y           .-'\
-                     /    '---.___________.---'      \
-                    ;      .    .    .    .    .      ;
-                    |    .    .    .    .    .    .   |
-                    ;      .    .    .    .    .      ;
-                     \   .    .    .    .    .    .  /
-                      '.       .    .    .         .'
-                        '-._____________________.-'
-                                  E * N K I
+
+                         .,:;:,.                  .,:;:,.
+                       .:iI1tt1I;.              .;I1tt1Ii:.
+                      :i1tfjfftt1I:            :I1ttffjt1i:
+                     ;I1tfjrrrjft1I;          ;I1tfjrrrjft1I;
+                     i1tfj/|\\rjft1i          i1tfjr/|\rjft1i
+                     I1tfj/::\rjft1I          I1tfjr/::\jft1I
+                     I1tfj|..|rjft1I          I1tfjr|..|jft1I
+                     i1tfj|..|rjft1i          i1tfjr|..|jft1i
+                     ;1tfj|..|rjft1;          ;1tfjr|..|jft1;
+                      I1tf\::/jft1I            I1tfj\::/ft1I
+                      :I1tf\;/ft1I:            :I1tf\;/ft1I:
+                       ;I1tt1tt1I;              ;I1tt1tt1I;
+                        :I1ttt1I:                :I1ttt1I:
+                         ;I1t1I;                  ;I1t1I;
+                          i1t1i                    i1t1i
+                          :I1I:                    :I1I:
+                           I1I    .,:;iiIIii;:,.    I1I
+                           ;I1;.:iI1tttttttt1Ii:.;1I;
+                         .:iI1ttffjjjjjjjjjjfftt1Ii:.
+                       .;I1tfjjrrr////////rrrjjft1I;.
+                     .:I1tfjr//|\\||||||||//|\\rjft1I:.
+                    ;I1tfjr/|\\\::::::::::///|\rjft1I;
+                   i1tfjr/|\\:.            .://|\rjft1i
+                  I1tfjr/|:.    .:;iiii;:.    .:|\rjft1I
+                 ;1tfjr/:.   .;I1fjjjjf1I;.   .:\rjft1;
+                 i1tfj/:   .;I1j#@@@@#j1I;.   :\jft1i
+                .I1tfj|   :I1j#@@@%@@@#j1I:   |jft1I.
+                :I1tfj|   ;I1j#@@. @@@#j1I;   |jft1I:
+                ;I1tfjr:   :I1j#@@@@#j1I:   :rjft1I;
+                iI1tfjjr;.   ':;iiii;:'   .;rjjft1Ii
+                I1tfjjrr/|:.            .:|\rrjjft1I
+               .I1tfjr/|:.    .:;;;;:.    .:|\rjft1I.
+              .:I1tfj/:.   .;I1tffft1I;.   .:\jft1I:.
+            .:iI1tfjr|.   :I1tffjjjfft1I:   .|rjft1Ii:.
+          .;I1tfjjrr/|.    ';I1tfff1I;'    .|\rrjjft1I;.
+       .,:iI1tfjjrr/|:.       ':I:'       .:|\rrjjft1Ii:,.
+   ----::::;;;;;iiI1tfj/;.      |      .;\jft1Iii;;;;;::::----
+      -----::::;;;;iiI1tfj/;.___Y___.;\jft1Iii;;;;::::-----
+          ----::::;;;;iiI1tfjjr/ \rjjft1Iii;;;;::::----
+                 .:;iI1tfjjrr/| | |\rrjjft1Ii;:.
+                .:I1tfjjrr/|\\\___///|\rrjjft1I:.
+               .;I1tfjjrr/|\\::::::///|\rrjjft1I;.
+              .:I1tfjjrr/|\\::::::::///|\rrjjft1I:.
+             .;I1tfjjrr/|\\::::::::::///|\rrjjft1I;.
+            .:I1tfjjrr/|\\::::::::::::///|\rrjjft1I:.
+            ;I1tfjjrr/|\\::::::::::::::///|\rrjjft1I;
+            iI1tfjjrr/|\\::::::::::::::///|\rrjjft1Ii
+             :;iI1tfjjrr/|\\::::::::///|\rrjjft1Ii;:
+                ':;iI1tfjjrr/|\\///|\rrjjft1Ii;:'
+                    ':;iiI11ttfffftt11Iii;:'
+                              E * N K I
+
 </pre>
 <h1 align="center">E*NKI</h1>
 <p align="center"><strong>Independent AI Builder · Agentic Systems · Digital Sovereignty</strong></p>
