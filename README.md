@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/white-rabbit.svg" width="72" height="96" alt="White rabbit in ASCII">
+  <img src="assets/white-rabbit.png" width="96" height="96" alt="White rabbit in profile, with a glitch across the eye">
 </p>
 <h1 align="center">E*NKI</h1>
 <p align="center"><strong>Independent AI Builder · Agentic Systems · Digital Sovereignty</strong></p>
