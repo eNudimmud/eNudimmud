@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 480" width="360" height="480" role="img" aria-labelledby="title">
+  <title id="title">White rabbit</title>
+  <desc>A little white rabbit sitting with its ears up, drawn in ASCII.</desc>
+  <style>
+    text {
+      font: 700 16.61px "DejaVu Sans Mono", Menlo, "Liberation Mono", "Courier New", monospace;
+      text-rendering: geometricPrecision;
+      white-space: pre;
+      fill: #fff;
+      stroke: #fff;
+      stroke-width: 0.45;
+      stroke-linejoin: round;
+    }
+    .ink { fill: #1b1c28; stroke: #1b1c28; stroke-width: 0.5 }
+    .pink { fill: #ffb4bf; stroke: #ffb4bf; stroke-width: 0.6 }
+    .shade { fill: #c4d2e7; stroke: #c4d2e7; stroke-width: 0.6 }
+    @media (min-width: 220px) {
+      .fur { stroke: #b8c6d9 }
+      .outline { stroke: #383a48 }
+      .blush { stroke: #ed758e }
+      .shadow { stroke: #829bb9 }
+    }
+  </style>
+  <!-- Each run of characters has a solid background so the outline survives at 72 px. -->
+  <g fill="none" stroke-width="10" shape-rendering="crispEdges">
+    <path class="fur" stroke="#ebf1f9" d="M130 23h40M260 23h50M120 33h30M170 33h10M240 33h30M300 33h20M120 43h20M170 43h10M230 43h30M310 43h10
+      M110 53h30M170 53h10M220 53h30M310 53h10M110 63h20M170 63h10M210 63h30M300 63h20M110 73h20M170 73h10
+      M210 73h20M300 73h10M100 83h30M160 83h10M200 83h20M290 83h20M100 93h20M160 93h10M190 93h20M290 93h10
+      M100 103h20M160 103h10M180 103h30M280 103h10M100 113h30M150 113h20M180 113h30M270 113h10M80 123h90M180 123h20
+      M250 123h20M60 133h110M180 133h20M240 133h10M50 143h150M220 143h20M50 153h140M210 153h10M40 163h70M140 163h70
+      M40 173h60M110 173h10M150 173h50M30 183h70M150 183h40M50 193h50M150 193h50M40 203h70M140 203h70M30 213h180
+      M40 223h150M60 233h120M80 243h90M120 253h60M100 263h120M60 273h10M80 273h160M50 283h210M50 293h220M40 303h240
+      M40 313h250M50 323h240M50 333h110M190 333h110M60 343h90M160 343h140M60 353h80M150 353h150M70 363h70M150 363h150
+      M320 363h20M80 373h50M140 373h150M310 373h40M90 383h10M110 383h20M140 383h150M310 383h40M70 393h10M100 393h20
+      M140 393h140M310 393h10M60 403h30M100 403h20M170 403h100M50 413h30M100 413h20M200 413h60M40 423h30M90 423h30
+      M160 423h40M220 423h30M40 433h10M60 433h20M90 433h20M140 433h100M80 443h30M130 443h20M160 443h20M190 443h20
+      M130 453h10M150 453h20M180 453h20"/>
+    <path class="outline" stroke="#272837" d="M130 13h40M260 13h50M120 23h10M170 23h10M240 23h20M310 23h10M110 33h10M180 33h10M230 33h10M320 33h10
+      M110 43h10M180 43h10M220 43h10M320 43h10M100 53h10M180 53h10M210 53h10M320 53h10M100 63h10M180 63h10
+      M200 63h10M320 63h10M100 73h10M180 73h10M200 73h10M310 73h10M90 83h10M170 83h10M190 83h10M310 83h10
+      M90 93h10M170 93h20M300 93h10M90 103h10M170 103h10M290 103h10M80 113h20M170 113h10M280 113h10M60 123h20
+      M270 123h10M50 133h10M250 133h20M40 143h10M240 143h10M40 153h10M220 153h20M30 163h10M110 163h30M210 163h10
+      M30 173h10M100 173h10M120 173h30M200 173h10M20 183h10M100 183h50M200 183h10M20 193h10M100 193h50M210 193h10
+      M20 203h10M110 203h30M210 203h10M20 213h10M210 213h10M30 223h10M200 223h10M40 233h10M200 233h10M50 243h10
+      M180 243h20M60 253h20M200 253h20M60 263h10M220 263h20M50 273h10M240 273h20M40 283h10M260 283h10M40 293h10
+      M270 293h10M30 303h10M280 303h10M30 313h10M290 313h10M30 323h10M290 323h10M40 333h10M300 333h10M40 343h10
+      M300 343h10M40 353h10M300 353h10M320 353h20M50 363h10M300 363h20M340 363h10M50 373h10M350 373h10M60 383h10
+      M350 383h10M60 393h10M340 393h10M50 403h10M90 403h10M140 403h10M300 403h40M40 413h10M90 413h10M130 413h20
+      M290 413h10M30 423h10M80 423h10M130 423h30M280 423h10M30 433h10M80 433h10M120 433h20M270 433h10M40 443h10
+      M70 443h10M120 443h10M240 443h30M50 453h20M80 453h10M110 453h20M220 453h20M90 463h20M130 463h90"/>
+    <path class="blush" stroke="#ff91a3" d="M150 33h20M270 33h30M140 43h30M260 43h50M140 53h30M250 53h60M130 63h40M240 63h60M130 73h40M230 73h70
+      M130 83h30M220 83h70M120 93h40M210 93h80M120 103h40M210 103h70M130 113h20M210 113h60M200 123h50M200 133h40
+      M200 143h20M190 153h20M30 193h20M30 203h10"/>
+    <path class="shadow" stroke="#abbcd5" d="M170 123h10M170 133h10M190 183h10M200 193h10M190 223h10M50 233h10M180 233h20M60 243h20M170 243h10M80 253h40
+      M180 253h20M70 263h30M70 273h10M40 323h10M160 333h30M50 343h10M150 343h10M50 353h10M140 353h10M60 363h10
+      M140 363h10M60 373h20M130 373h10M290 373h20M70 383h20M100 383h10M130 383h10M290 383h20M80 393h20M120 393h20
+      M280 393h30M320 393h20M120 403h20M150 403h20M270 403h30M80 413h10M120 413h10M150 413h50M260 413h30M70 423h10
+      M120 423h10M200 423h20M250 423h30M50 433h10M110 433h10M240 433h30M50 443h20M110 443h10M150 443h10M180 443h10
+      M210 443h30M90 453h20M140 453h10M170 453h10M200 453h20"/>
+  </g>
+  <!-- @ outline and eye, # fur, X nose and ears, % shadows. -->
+  <g transform="scale(1 0.8)" xml:space="preserve">
+    <text x="130" y="22.5" textLength="180" lengthAdjust="spacingAndGlyphs"><tspan class="ink">@@@@</tspan>         <tspan class="ink">@@@@@</tspan></text>
+    <text x="120" y="35" textLength="200" lengthAdjust="spacingAndGlyphs"><tspan class="ink">@</tspan>####<tspan class="ink">@</tspan>      <tspan class="ink">@@</tspan>#####<tspan class="ink">@</tspan></text>
+    <text x="110" y="47.5" textLength="220" lengthAdjust="spacingAndGlyphs"><tspan class="ink">@</tspan>###<tspan class="pink">XX</tspan>#<tspan class="ink">@</tspan>    <tspan class="ink">@</tspan>###<tspan class="pink">XXX</tspan>##<tspan class="ink">@</tspan></text>
+    <text x="110" y="60" textLength="220" lengthAdjust="spacingAndGlyphs"><tspan class="ink">@</tspan>##<tspan class="pink">XXX</tspan>#<tspan class="ink">@</tspan>   <tspan class="ink">@</tspan>###<tspan class="pink">XXXXX</tspan>#<tspan class="ink">@</tspan></text>
+    <text x="100" y="72.5" textLength="230" lengthAdjust="spacingAndGlyphs"><tspan class="ink">@</tspan>###<tspan class="pink">XXX</tspan>#<tspan class="ink">@</tspan>  <tspan class="ink">@</tspan>###<tspan class="pink">XXXXXX</tspan>#<tspan class="ink">@</tspan></text>
+    <text x="100" y="85" textLength="230" lengthAdjust="spacingAndGlyphs"><tspan class="ink">@</tspan>##<tspan class="pink">XXXX</tspan>#<tspan class="ink">@</tspan> <tspan class="ink">@</tspan>###<tspan class="pink">XXXXXX</tspan>##<tspan class="ink">@</tspan></text>
+    <text x="100" y="97.5" textLength="220" lengthAdjust="spacingAndGlyphs"><tspan class="ink">@</tspan>##<tspan class="pink">XXXX</tspan>#<tspan class="ink">@</tspan> <tspan class="ink">@</tspan>##<tspan class="pink">XXXXXXX</tspan>#<tspan class="ink">@</tspan></text>
+    <text x="90" y="110" textLength="230" lengthAdjust="spacingAndGlyphs"><tspan class="ink">@</tspan>###<tspan class="pink">XXX</tspan>#<tspan class="ink">@</tspan> <tspan class="ink">@</tspan>##<tspan class="pink">XXXXXXX</tspan>##<tspan class="ink">@</tspan></text>
+    <text x="90" y="122.5" textLength="220" lengthAdjust="spacingAndGlyphs"><tspan class="ink">@</tspan>##<tspan class="pink">XXXX</tspan>#<tspan class="ink">@@</tspan>##<tspan class="pink">XXXXXXXX</tspan>#<tspan class="ink">@</tspan></text>
+    <text x="90" y="135" textLength="210" lengthAdjust="spacingAndGlyphs"><tspan class="ink">@</tspan>##<tspan class="pink">XXXX</tspan>#<tspan class="ink">@</tspan>###<tspan class="pink">XXXXXXX</tspan>#<tspan class="ink">@</tspan></text>
+    <text x="80" y="147.5" textLength="210" lengthAdjust="spacingAndGlyphs"><tspan class="ink">@@</tspan>###<tspan class="pink">XX</tspan>##<tspan class="ink">@</tspan>###<tspan class="pink">XXXXXX</tspan>#<tspan class="ink">@</tspan></text>
+    <text x="60" y="160" textLength="220" lengthAdjust="spacingAndGlyphs"><tspan class="ink">@@</tspan>#########<tspan class="shade">%</tspan>##<tspan class="pink">XXXXX</tspan>##<tspan class="ink">@</tspan></text>
+    <text x="50" y="172.5" textLength="220" lengthAdjust="spacingAndGlyphs"><tspan class="ink">@</tspan>###########<tspan class="shade">%</tspan>##<tspan class="pink">XXXX</tspan>#<tspan class="ink">@@</tspan></text>
+    <text x="40" y="185" textLength="210" lengthAdjust="spacingAndGlyphs"><tspan class="ink">@</tspan>###############<tspan class="pink">XX</tspan>##<tspan class="ink">@</tspan></text>
+    <text x="40" y="197.5" textLength="200" lengthAdjust="spacingAndGlyphs"><tspan class="ink">@</tspan>##############<tspan class="pink">XX</tspan>#<tspan class="ink">@@</tspan></text>
+    <text x="30" y="210" textLength="190" lengthAdjust="spacingAndGlyphs"><tspan class="ink">@</tspan>#######<tspan class="ink">@@@</tspan>#######<tspan class="ink">@</tspan></text>
+    <text x="30" y="222.5" textLength="180" lengthAdjust="spacingAndGlyphs"><tspan class="ink">@</tspan>######<tspan class="ink">@</tspan>#<tspan class="ink">@@@</tspan>#####<tspan class="ink">@</tspan></text>
+    <text x="20" y="235" textLength="190" lengthAdjust="spacingAndGlyphs"><tspan class="ink">@</tspan>#######<tspan class="ink">@@@@@</tspan>####<tspan class="shade">%</tspan><tspan class="ink">@</tspan></text>
+    <text x="20" y="247.5" textLength="200" lengthAdjust="spacingAndGlyphs"><tspan class="ink">@</tspan><tspan class="pink">XX</tspan>#####<tspan class="ink">@@@@@</tspan>#####<tspan class="shade">%</tspan><tspan class="ink">@</tspan></text>
+    <text x="20" y="260" textLength="200" lengthAdjust="spacingAndGlyphs"><tspan class="ink">@</tspan><tspan class="pink">X</tspan>#######<tspan class="ink">@@@</tspan>#######<tspan class="ink">@</tspan></text>
+    <text x="20" y="272.5" textLength="200" lengthAdjust="spacingAndGlyphs"><tspan class="ink">@</tspan>##################<tspan class="ink">@</tspan></text>
+    <text x="30" y="285" textLength="180" lengthAdjust="spacingAndGlyphs"><tspan class="ink">@</tspan>###############<tspan class="shade">%</tspan><tspan class="ink">@</tspan></text>
+    <text x="40" y="297.5" textLength="170" lengthAdjust="spacingAndGlyphs"><tspan class="ink">@</tspan><tspan class="shade">%</tspan>############<tspan class="shade">%%</tspan><tspan class="ink">@</tspan></text>
+    <text x="50" y="310" textLength="150" lengthAdjust="spacingAndGlyphs"><tspan class="ink">@</tspan><tspan class="shade">%%</tspan>#########<tspan class="shade">%</tspan><tspan class="ink">@@</tspan></text>
+    <text x="60" y="322.5" textLength="160" lengthAdjust="spacingAndGlyphs"><tspan class="ink">@@</tspan><tspan class="shade">%%%%</tspan>######<tspan class="shade">%%</tspan><tspan class="ink">@@</tspan></text>
+    <text x="60" y="335" textLength="180" lengthAdjust="spacingAndGlyphs"><tspan class="ink">@</tspan><tspan class="shade">%%%</tspan>############<tspan class="ink">@@</tspan></text>
+    <text x="50" y="347.5" textLength="210" lengthAdjust="spacingAndGlyphs"><tspan class="ink">@</tspan>#<tspan class="shade">%</tspan>################<tspan class="ink">@@</tspan></text>
+    <text x="40" y="360" textLength="230" lengthAdjust="spacingAndGlyphs"><tspan class="ink">@</tspan>#####################<tspan class="ink">@</tspan></text>
+    <text x="40" y="372.5" textLength="240" lengthAdjust="spacingAndGlyphs"><tspan class="ink">@</tspan>######################<tspan class="ink">@</tspan></text>
+    <text x="30" y="385" textLength="260" lengthAdjust="spacingAndGlyphs"><tspan class="ink">@</tspan>########################<tspan class="ink">@</tspan></text>
+    <text x="30" y="397.5" textLength="270" lengthAdjust="spacingAndGlyphs"><tspan class="ink">@</tspan>#########################<tspan class="ink">@</tspan></text>
+    <text x="30" y="410" textLength="270" lengthAdjust="spacingAndGlyphs"><tspan class="ink">@</tspan><tspan class="shade">%</tspan>########################<tspan class="ink">@</tspan></text>
+    <text x="40" y="422.5" textLength="270" lengthAdjust="spacingAndGlyphs"><tspan class="ink">@</tspan>###########<tspan class="shade">%%%</tspan>###########<tspan class="ink">@</tspan></text>
+    <text x="40" y="435" textLength="270" lengthAdjust="spacingAndGlyphs"><tspan class="ink">@</tspan><tspan class="shade">%</tspan>#########<tspan class="shade">%</tspan>##############<tspan class="ink">@</tspan></text>
+    <text x="40" y="447.5" textLength="300" lengthAdjust="spacingAndGlyphs"><tspan class="ink">@</tspan><tspan class="shade">%</tspan>########<tspan class="shade">%</tspan>###############<tspan class="ink">@</tspan> <tspan class="ink">@@</tspan></text>
+    <text x="50" y="460" textLength="300" lengthAdjust="spacingAndGlyphs"><tspan class="ink">@</tspan><tspan class="shade">%</tspan>#######<tspan class="shade">%</tspan>###############<tspan class="ink">@@</tspan>##<tspan class="ink">@</tspan></text>
+    <text x="50" y="472.5" textLength="310" lengthAdjust="spacingAndGlyphs"><tspan class="ink">@</tspan><tspan class="shade">%%</tspan>#####<tspan class="shade">%</tspan>###############<tspan class="shade">%%</tspan>####<tspan class="ink">@</tspan></text>
+    <text x="60" y="485" textLength="300" lengthAdjust="spacingAndGlyphs"><tspan class="ink">@</tspan><tspan class="shade">%%</tspan>#<tspan class="shade">%</tspan>##<tspan class="shade">%</tspan>###############<tspan class="shade">%%</tspan>####<tspan class="ink">@</tspan></text>
+    <text x="60" y="497.5" textLength="290" lengthAdjust="spacingAndGlyphs"><tspan class="ink">@</tspan>#<tspan class="shade">%%</tspan>##<tspan class="shade">%%</tspan>##############<tspan class="shade">%%%</tspan>#<tspan class="shade">%%</tspan><tspan class="ink">@</tspan></text>
+    <text x="50" y="510" textLength="290" lengthAdjust="spacingAndGlyphs"><tspan class="ink">@</tspan>###<tspan class="ink">@</tspan>##<tspan class="shade">%%</tspan><tspan class="ink">@</tspan><tspan class="shade">%%</tspan>##########<tspan class="shade">%%%</tspan><tspan class="ink">@@@@</tspan></text>
+    <text x="40" y="522.5" textLength="260" lengthAdjust="spacingAndGlyphs"><tspan class="ink">@</tspan>###<tspan class="shade">%</tspan><tspan class="ink">@</tspan>##<tspan class="shade">%</tspan><tspan class="ink">@@</tspan><tspan class="shade">%%%%%</tspan>######<tspan class="shade">%%%</tspan><tspan class="ink">@</tspan></text>
+    <text x="30" y="535" textLength="260" lengthAdjust="spacingAndGlyphs"><tspan class="ink">@</tspan>###<tspan class="shade">%</tspan><tspan class="ink">@</tspan>###<tspan class="shade">%</tspan><tspan class="ink">@@@</tspan>####<tspan class="shade">%%</tspan>###<tspan class="shade">%%%</tspan><tspan class="ink">@</tspan></text>
+    <text x="30" y="547.5" textLength="250" lengthAdjust="spacingAndGlyphs"><tspan class="ink">@</tspan>#<tspan class="shade">%</tspan>##<tspan class="ink">@</tspan>##<tspan class="shade">%</tspan><tspan class="ink">@@</tspan>##########<tspan class="shade">%%%</tspan><tspan class="ink">@</tspan></text>
+    <text x="40" y="560" textLength="230" lengthAdjust="spacingAndGlyphs"><tspan class="ink">@</tspan><tspan class="shade">%%</tspan><tspan class="ink">@</tspan>###<tspan class="shade">%</tspan><tspan class="ink">@</tspan>##<tspan class="shade">%</tspan>##<tspan class="shade">%</tspan>##<tspan class="shade">%%%</tspan><tspan class="ink">@@@</tspan></text>
+    <text x="50" y="572.5" textLength="190" lengthAdjust="spacingAndGlyphs"><tspan class="ink">@@</tspan> <tspan class="ink">@</tspan><tspan class="shade">%%</tspan><tspan class="ink">@@</tspan>#<tspan class="shade">%</tspan>##<tspan class="shade">%</tspan>##<tspan class="shade">%%</tspan><tspan class="ink">@@</tspan></text>
+    <text x="90" y="585" textLength="130" lengthAdjust="spacingAndGlyphs"><tspan class="ink">@@</tspan>  <tspan class="ink">@@@@@@@@@</tspan></text>
+  </g>
+</svg>

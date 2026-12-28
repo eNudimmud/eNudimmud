@@ -1,17 +1,6 @@
-<pre align="center">
-       /)  /)
-      / / / /
-     / / / /
-    (  \/ /
-    /     \
-   /  o    \
-  (     _  )
-   \  '--'/
-    /    '---.
-   /          \
-  (            )o
-   \__/\______/
-</pre>
+<p align="center">
+  <img src="assets/white-rabbit.svg" width="72" height="96" alt="White rabbit in ASCII">
+</p>
 <h1 align="center">E*NKI</h1>
 <p align="center"><strong>Independent AI Builder · Agentic Systems · Digital Sovereignty</strong></p>
 <p align="center">Switzerland / Open-source AI / Real-world engineering</p>
