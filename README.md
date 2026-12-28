@@ -32,6 +32,18 @@ I explore how agentic systems can remain accessible, portable and accountable �
 
 Projects range from experimental prototypes to documented, tested implementations. See each repository for its scope and limitations.
 
+### Engineering evidence
+
+| Project | Independently inspectable CI evidence |
+| :--- | :--- |
+| E*NKI Engine | [27 Dec 2026 — build, typecheck, lint and tests](https://github.com/eNudimmud/E-NKI-Engine/actions/runs/52050123870) |
+| U*TTU Studio | [27 Dec 2026 — unit checks and Chromium, Firefox, WebKit browser tests](https://github.com/eNudimmud/U-TTU-Studio/actions/runs/52074190939) (simulated provider) |
+| Blender Cloud Agent | [20 Oct 2026 — real Blender rendering, container isolation, restart persistence and HTTPS browser tests](https://github.com/eNudimmud/Blender-Cloud-Agent/actions/runs/39472802728) |
+
+These are dated validation records, not claims of production readiness or independent security certification.
+
+[Engineering case studies](portfolio/engineering.md)
+
 ## Research interests
 
 - Portable agent identities, context engineering and skill lifecycle management
