@@ -49,7 +49,7 @@ Python · TypeScript · GitHub Actions · Docker · Hermes Agent · Obsidian
 
 My workflow combines AI-assisted development with architecture, integration, review and testing. I value explicit constraints, evidence and honest descriptions of what is and is not implemented.
 
-I follow and build with the [Nous Research](https://github.com/NousResearch) ecosystem, particularly [Hermes Agent](https://github.com/NousResearch/hermes-agent).
+I follow and build with the [Nous Research](https://github.com/NousResearch) ecosystem.
 
 **Open to remote collaborations in agentic AI, developer tooling, integrations and open-source ecosystems.**
 
