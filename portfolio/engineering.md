@@ -2,30 +2,9 @@
 
 [Profile](../README.md) · [Project index](README.md) · [Contact](https://enudimmud.github.io/helvetic-vault/en/contact/)
 
-These are five design decisions from my projects. I use AI tools to help me write and review code. The source links below point to the revisions discussed here.
+These are four design decisions from my projects. I use AI tools to help me write and review code. The source links below point to the revisions discussed here.
 
-[Voice](#hermes-avatar) · [Approval](#enki-engine) · [Mobile](#blender-cloud-agent) · [Verification](#streamproof) · [Film](#uttu-studio)
-
-## Hermes Avatar
-
-**What should make an avatar start speaking?**
-
-Hermes can stream several words while the speech service is still preparing the first sound. In [E\*NKI Avatar](https://github.com/eNudimmud/E-NKI-AVATAR), text events feed speech synthesis. The browser measures the audio sent to the speakers and uses its level to blend three mouth shapes. This gives a visual rhythm to speech. It does not identify phonemes from audio.
-
-When I interrupt a turn, the plugin stops local playback before asking Hermes to interrupt the session. That order matters when the network is slow.
-
-[Follow the text stream](https://github.com/eNudimmud/E-NKI-AVATAR/blob/1b73db3633f8647524ca90b6f6d98e6baa33e995/dashboard/dist/index.js#L659-L691) · [Inspect playback](https://github.com/eNudimmud/E-NKI-AVATAR/blob/1b73db3633f8647524ca90b6f6d98e6baa33e995/dashboard/dist/index.js#L450-L485) · [Inspect interruption](https://github.com/eNudimmud/E-NKI-AVATAR/blob/1b73db3633f8647524ca90b6f6d98e6baa33e995/dashboard/dist/index.js#L979-L987)
-
-**Try it without a Hermes account.** With Git and Node.js 22.13 or later, these two checks need no npm install.
-
-```sh
-git clone https://github.com/eNudimmud/E-NKI-AVATAR.git
-cd E-NKI-AVATAR
-node scripts/validate-avatar2d.mjs
-node --check dashboard/dist/index.js
-```
-
-The [recorded build](https://github.com/eNudimmud/E-NKI-AVATAR/actions/runs/33997643600) checks the five WebP assets and JavaScript syntax. The [four package tests](https://github.com/eNudimmud/E-NKI-AVATAR/blob/1b73db3633f8647524ca90b6f6d98e6baa33e995/tests/plugin-package.test.mjs) exercise registration and rendering with a simulated host. Live transcription and speech synthesis require a configured Hermes session.
+[Approval](#enki-engine) · [Mobile](#blender-cloud-agent) · [Verification](#streamproof) · [Film](#uttu-studio)
 
 ## ENKI Engine
 
