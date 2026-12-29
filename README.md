@@ -2,7 +2,7 @@
   <img src="assets/white-rabbit.png" width="96" height="96" alt="White rabbit in profile, with a glitch across the eye">
 </p>
 <h1 align="center">E*NKI</h1>
-<p align="center"><strong>Independent AI developer and organic market gardener in Switzerland</strong></p>
+<p align="center"><strong>Independent builder · Agentic AI · Robotics · Technological sovereignty</strong></p>
 <p align="center">
   <a href="https://e-nki.ch/">e-nki.ch</a> ·
   <a href="portfolio/README.md">Projects</a> ·
@@ -11,24 +11,32 @@
   <a href="README.fr.md">Français</a>
 </p>
 
-I'm JD. In the early days of [Hermes Agent](https://github.com/NousResearch/hermes-agent) from Nous Research, I ran it locally on a Steam Deck. I sent it tasks over Telegram from my greenhouses. That same phone became my main development tool.
+I'm JD, an independent developer born in 1993 and an organic market gardener in Switzerland. I build at the intersection of artificial intelligence, robotics, digital creation and decentralized infrastructure.
 
-## [E\*NKI Avatar](https://github.com/eNudimmud/E-NKI-AVATAR) for Hermes
+Hermes Agent by Nous Research is central to my experiments. I explore AI systems whose identity, memory and skills can persist independently of the model or interface hosting them.
 
-I built a voice interface for the Hermes dashboard. The avatar’s mouth follows the sound you hear, even when text arrives ahead of speech. The browser blends five portraits locally using WebGL.
+## Development & research
 
-<p align="center">
-  <a href="https://github.com/eNudimmud/E-NKI-AVATAR"><img src="https://raw.githubusercontent.com/eNudimmud/E-NKI-AVATAR/7d5b091a586e8c00a4834de01a2bc948da6c241e/docs/images/hermes-dashboard.webp" width="600" alt="E*NKI Avatar showing the white rabbit and the voice and text controls in the Hermes dashboard plugin"></a><br>
-  <sub>Local preview · simulated session · <a href="https://github.com/eNudimmud/E-NKI-AVATAR#run-the-checks">Run the checks</a></sub>
-</p>
+| Domain | Focus |
+| --- | --- |
+| Agentic AI | Multi-agent orchestration, MCP, persistent memory, reusable skills and local execution. |
+| Agent safety | Explicit authorization, human oversight, auditability and safeguards outside the LLM. |
+| Robotics | Portable agent identities, simulation, physical interfaces and general-purpose robotics. |
+| Digital creation | Image, video and 3D pipelines, storyboarding and creative automation. |
+| Decentralized infrastructure | Solana, independent verification, digital ownership and heritage continuity. |
+| Autonomy & resilience | Agriculture, applied robotics, energy and knowledge sharing. |
 
-## More of my work
+## Selected public work
 
-- **[E\*NKI Engine](https://github.com/eNudimmud/E-NKI-Engine)** · What happens when an agent tries to send something without approval? [Follow the test](https://github.com/eNudimmud/E-NKI-Engine/blob/b5a2d49380a87a0f8c20dcaf4a3df1a0f90fa7f2/test/barrier.test.ts#L47-L58).
-- **[Blender Cloud Agent](https://github.com/eNudimmud/Blender-Cloud-Agent)** · Build a scene on a phone, review the changes and render it on a server. [See the mobile workspace](https://github.com/eNudimmud/Blender-Cloud-Agent/blob/main/docs/images/android-workspace.webp).
-- **[StreamProof](https://github.com/eNudimmud/StreamProof-Verifier)** · A total can be correct even when two rows are wrong. [Try the CHF 450 example](https://github.com/eNudimmud/StreamProof-Verifier/blob/main/StreamProof-Exercice.pdf).
+- [E*NKI Engine](https://github.com/eNudimmud/E-NKI-Engine) — sovereign agent orchestration and execution controls.
+- [U*TTU Studio](https://github.com/eNudimmud/U-TTU-Studio) — AI-assisted audiovisual creation environment.
+- [Blender Cloud Agent](https://github.com/eNudimmud/Blender-Cloud-Agent) — agentic interface for remote 3D creation.
+- [StreamProof](https://github.com/eNudimmud/StreamProof-Verifier) — reproducible data verification.
+- [Agent Skills](https://github.com/eNudimmud/agent-skills) — agent skills repository.
 
-[Browse by topic](portfolio/README.md) · [Five engineering decisions](portfolio/engineering.md)
+Some of my research and prototypes remain private. The areas above include projects at different stages of maturity.
+
+[Portfolio](portfolio/README.md) · [Engineering notes](portfolio/engineering.md)
 
 ## Projects & Research I Follow
 
