@@ -30,6 +30,16 @@ J’ai développé une interface vocale pour le tableau de bord Hermes. La bouch
 
 [Projets par thème (EN)](portfolio/README.md) · [Cinq choix techniques expliqués (EN)](portfolio/engineering.md)
 
+## Projets et recherches que je suis
+
+**IA et recherche** — [Nous Research](https://github.com/NousResearch) · [Andrej Karpathy](https://github.com/karpathy) · [Hugging Face](https://github.com/huggingface) · [DeepSeek](https://github.com/deepseek-ai) · [Tencent](https://github.com/Tencent) · [Humalike](https://github.com/Humalike)
+
+**Robotique et simulation** — [Unitree Robotics](https://github.com/unitreerobotics) · [NVIDIA](https://github.com/NVIDIA) · [Isaac Sim](https://github.com/isaac-sim/IsaacSim)
+
+**Outils créatifs** — [Blender](https://github.com/blender/blender) · [ComfyUI](https://github.com/Comfy-Org/ComfyUI)
+
+**Infrastructure décentralisée** — [Solana Labs](https://github.com/solana-labs) · [NEAR Protocol](https://github.com/near)
+
 ## Collaborer avec moi
 
 Je suis disponible pour des **missions rémunérées à distance, à temps partiel**, sur les agents IA, les interfaces vocales et les outils de développement.
