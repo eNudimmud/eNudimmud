@@ -2,74 +2,36 @@
   <img src="assets/white-rabbit.png" width="96" height="96" alt="White rabbit in profile, with a glitch across the eye">
 </p>
 <h1 align="center">E*NKI</h1>
-<p align="center"><strong>Independent AI Builder · Agentic Systems · Digital Sovereignty</strong></p>
-<p align="center">Switzerland / Open-source AI / Real-world engineering</p>
-<p align="center"><a href="https://x.com/HelveticVault">X — @HelveticVault</a> · <a href="https://enudimmud.github.io/helvetic-vault/">HelveticVault</a></p>
+<p align="center"><strong>Independent AI developer and organic market gardener in Switzerland</strong></p>
+<p align="center">
+  <a href="https://e-nki.ch/">e-nki.ch</a> ·
+  <a href="portfolio/README.md">Projects</a> ·
+  <a href="portfolio/engineering.md">Notes</a> ·
+  <a href="https://enudimmud.github.io/helvetic-vault/en/contact/">Contact</a> ·
+  <a href="README.fr.md">Français</a>
+</p>
 
----
+I'm JD. In the early days of [Hermes Agent](https://github.com/NousResearch/hermes-agent) from Nous Research, I ran it locally on a Steam Deck. I sent it tasks over Telegram from my greenhouses. That same phone became my main development tool.
 
-## From greenhouses to autonomous agents
+## [E\*NKI Avatar](https://github.com/eNudimmud/E-NKI-AVATAR) for Hermes
 
-I'm a self-taught builder and independent organic farmer in Switzerland.
+I built a voice interface for the Hermes dashboard. The avatar’s mouth follows the sound you hear, even when text arrives ahead of speech. The browser blends five portraits locally using WebGL.
 
-In the early days of Hermes Agent, I ran it locally on a Steam Deck, interacting with it through Telegram while working in my greenhouses. My smartphone became my development interface.
+<p align="center">
+  <a href="https://github.com/eNudimmud/E-NKI-AVATAR"><img src="https://raw.githubusercontent.com/eNudimmud/E-NKI-AVATAR/7d5b091a586e8c00a4834de01a2bc948da6c241e/docs/images/hermes-dashboard.webp" width="600" alt="E*NKI Avatar showing the white rabbit and the voice and text controls in the Hermes dashboard plugin"></a><br>
+  <sub>Local preview · simulated session · <a href="https://github.com/eNudimmud/E-NKI-AVATAR#run-the-checks">Run the checks</a></sub>
+</p>
 
-I explore how agentic systems can remain accessible, portable and accountable — even outside conventional computing environments.
+## More of my work
 
-## Selected engineering projects
+- **[E\*NKI Engine](https://github.com/eNudimmud/E-NKI-Engine)** · What happens when an agent tries to send something without approval? [Follow the test](https://github.com/eNudimmud/E-NKI-Engine/blob/b5a2d49380a87a0f8c20dcaf4a3df1a0f90fa7f2/test/barrier.test.ts#L47-L58).
+- **[Blender Cloud Agent](https://github.com/eNudimmud/Blender-Cloud-Agent)** · Build a scene on a phone, review the changes and render it on a server. [See the mobile workspace](https://github.com/eNudimmud/Blender-Cloud-Agent/blob/main/docs/images/android-workspace.webp).
+- **[StreamProof](https://github.com/eNudimmud/StreamProof-Verifier)** · A total can be correct even when two rows are wrong. [Try the CHF 450 example](https://github.com/eNudimmud/StreamProof-Verifier/blob/main/StreamProof-Exercice.pdf).
 
-| Project | Engineering focus |
-| :--- | :--- |
-| [E*NKI Engine](https://github.com/eNudimmud/E-NKI-Engine) | Experimental agent orchestration, policy enforcement, human approval and audit trails |
-| [Blender Cloud Agent](https://github.com/eNudimmud/Blender-Cloud-Agent) | Mobile-first 3D workspace, persistent projects, isolated render workers and asynchronous jobs |
-| [U*TTU Studio](https://github.com/eNudimmud/U-TTU-Studio) | AI-assisted filmmaking and multimodal creative workflows |
-| [StreamProof Verifier](https://github.com/eNudimmud/StreamProof-Verifier) | Offline verification, signed reports and reproducible checks |
-| [x402 Audit Service](https://github.com/eNudimmud/x402-audit-service) | Experimental payment-gated APIs for agent clients |
-| [HelveticVault](https://github.com/eNudimmud/helvetic-vault) | Applied AI, automation and digital sovereignty |
+[Browse by topic](portfolio/README.md) · [Five engineering decisions](portfolio/engineering.md)
 
-### Explore the evidence
+## Work with me
 
-- [Blender Cloud Agent — validation record](https://github.com/eNudimmud/Blender-Cloud-Agent/blob/main/docs/VALIDATION.md)
-- [StreamProof — public verifier and fictional exercise](https://streamproof-verifier.vercel.app/)
-- [E*NKI Engine — source and architecture](https://github.com/eNudimmud/E-NKI-Engine)
+I'm open to **paid, part-time remote work** on agent integrations, voice interfaces and developer tools.
 
-Projects range from experimental prototypes to documented, tested implementations. See each repository for its scope and limitations.
-
-### Engineering evidence
-
-| Project | Independently inspectable CI evidence |
-| :--- | :--- |
-| E*NKI Engine | [27 Dec 2026 — build, typecheck, lint and tests](https://github.com/eNudimmud/E-NKI-Engine/actions/runs/52050123870) |
-| U*TTU Studio | [27 Dec 2026 — unit checks and Chromium, Firefox, WebKit browser tests](https://github.com/eNudimmud/U-TTU-Studio/actions/runs/52074190939) (simulated provider) |
-| Blender Cloud Agent | [20 Oct 2026 — real Blender rendering, container isolation, restart persistence and HTTPS browser tests](https://github.com/eNudimmud/Blender-Cloud-Agent/actions/runs/39472802728) |
-
-These are dated validation records, not claims of production readiness or independent security certification.
-
-[Engineering case studies](portfolio/engineering.md)
-
-## Agentic systems research
-
-My current research focuses on portable agent profiles, bounded context loading, persistent knowledge, skill-library diagnostics and separating model proposals from execution authority. I explore these problems through real-world use of Hermes Agent and experimental tooling.
-
-## Research interests
-
-- Portable agent identities, context engineering and skill lifecycle management
-- Persistent knowledge systems and memory integrity
-- Separation of model decisions from execution authority
-- Human oversight, reproducibility and verifiable computing
-- Local and hybrid AI infrastructure
-- Creative tools, agriculture and robotics
-
-I also maintain private agent projects and experimental environments. Their source code and operational data remain private.
-
-## Working approach
-
-Python · TypeScript · GitHub Actions · Docker · Hermes Agent · Obsidian
-
-My workflow combines AI-assisted development with architecture, integration, review and testing. I value explicit constraints, evidence and honest descriptions of what is and is not implemented.
-
-I follow and build with the [Nous Research](https://github.com/NousResearch) ecosystem.
-
-**Open to paid, flexible remote collaborations in agentic AI, developer tooling, integrations and open-source ecosystems. Based in Switzerland.**
-
-> Intelligence should expand human autonomy, not create new dependencies.
+[Contact me](https://enudimmud.github.io/helvetic-vault/en/contact/) · [@HelveticVault on X](https://x.com/HelveticVault)
