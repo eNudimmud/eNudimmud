@@ -2,11 +2,10 @@
 
 [Profile](../README.md) · [Français](../README.fr.md) · [Engineering notes](engineering.md) · [Contact](https://enudimmud.github.io/helvetic-vault/en/contact/)
 
-If you use Hermes, start with **[E\*NKI Avatar](https://github.com/eNudimmud/E-NKI-AVATAR)**. For a concrete example of how I test agent behavior, try the [missing approval case](engineering.md#enki-engine).
+Selected public projects across agent infrastructure, creative software and independent verification.
 
 ## Agents and interfaces
 
-- [E\*NKI Avatar](https://github.com/eNudimmud/E-NKI-AVATAR) — An independent Hermes dashboard plugin with voice input, streamed speech and a WebGL portrait. [See the interface](https://github.com/eNudimmud/E-NKI-AVATAR/blob/main/docs/images/hermes-dashboard.webp)
 - [E\*NKI Engine](https://github.com/eNudimmud/E-NKI-Engine) — A TypeScript runtime for scoped actions, approval and audit records. [Read the architecture](https://github.com/eNudimmud/E-NKI-Engine/blob/main/docs/ARCHITECTURE.md)
 - [Apot](https://github.com/eNudimmud/tamagotchi-app) — A virtual companion for PC and Android. The repository tracks the Unity scene and Python backend. [Development roadmap](https://github.com/eNudimmud/tamagotchi-app/blob/main/docs/plan/ROADMAP_V1.md)
 
