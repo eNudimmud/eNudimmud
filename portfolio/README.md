@@ -2,7 +2,25 @@
 
 [Profile](../README.md) · [Français](../README.fr.md) · [Engineering notes](engineering.md) · [Contact](https://enudimmud.github.io/helvetic-vault/en/contact/)
 
-Selected public projects across agent infrastructure, creative software and independent verification.
+## My core projects
+
+My work revolves around an independent ecosystem of projects, most of whose core repositories remain private.
+
+| Project | Mission |
+| --- | --- |
+| **E*NKI** | Sovereign agent orchestration: portable identity, memory, skills and governance. |
+| **N*ABU** | Research into autonomous financial agents, simulation and risk controls outside the LLM. |
+| **CORE** | Research into persona continuity across different robotic bodies. |
+| **A*SARI** | Robotics engineering, simulation and machine experimentation. |
+| **U*TTU** | Agentic audiovisual creation ecosystem, from concept to production. |
+| **PROJECT SEED** | Knowledge atlas and research initiative for autonomy, agriculture and technological resilience. |
+| **AETERNUM** | Research into digital heritage continuity and sovereign ownership. |
+| **MADE IN.** | Creator marketplace concept and artwork provenance. |
+| **λP⊙T** | Creative universe and digital companion experimentation. |
+
+These projects span research, prototypes and software under development. Private repositories are not publicly accessible.
+
+## Public implementations & experiments
 
 ## Agents and interfaces
 
