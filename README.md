@@ -30,6 +30,16 @@ I built a voice interface for the Hermes dashboard. The avatar’s mouth follows
 
 [Browse by topic](portfolio/README.md) · [Five engineering decisions](portfolio/engineering.md)
 
+## Projects & Research I Follow
+
+**AI & research** — [Nous Research](https://github.com/NousResearch) · [Andrej Karpathy](https://github.com/karpathy) · [Hugging Face](https://github.com/huggingface) · [DeepSeek](https://github.com/deepseek-ai) · [Tencent](https://github.com/Tencent) · [Humalike](https://github.com/Humalike)
+
+**Robotics & simulation** — [Unitree Robotics](https://github.com/unitreerobotics) · [NVIDIA](https://github.com/NVIDIA) · [Isaac Sim](https://github.com/isaac-sim/IsaacSim)
+
+**Creative tools** — [Blender](https://github.com/blender/blender) · [ComfyUI](https://github.com/Comfy-Org/ComfyUI)
+
+**Decentralized infrastructure** — [Solana Labs](https://github.com/solana-labs) · [NEAR Protocol](https://github.com/near)
+
 ## Work with me
 
 I'm open to **paid, part-time remote work** on agent integrations, voice interfaces and developer tools.
