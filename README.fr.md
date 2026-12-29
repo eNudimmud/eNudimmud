@@ -15,16 +15,23 @@ Je suis JD, développeur indépendant né en 1993 et maraîcher bio en Suisse. J
 
 Hermes Agent de Nous Research est au cœur de mes expérimentations. J'explore une IA capable de conserver son identité, sa mémoire et ses compétences indépendamment du modèle ou de l'interface qui l'héberge.
 
-## Axes de développement
+## Mes projets principaux
 
-| Domaine | Travaux et recherches |
+Mon travail s'organise autour d'un écosystème de projets indépendants, dont les dépôts les plus importants restent privés.
+
+| Projet | Mission |
 | --- | --- |
-| IA agentique | Orchestration multi-agents, MCP, mémoire persistante, compétences réutilisables et exécution locale. |
-| Sûreté des agents | Autorisations explicites, validation humaine, auditabilité et garde-fous indépendants du LLM. |
-| Robotique | Identités agentiques portables, simulation, interfaces physiques et robotique polyvalente. |
-| Création numérique | Pipelines image, vidéo et 3D, storyboard et automatisation créative. |
-| Infrastructures décentralisées | Solana, vérification indépendante, propriété numérique et transmission du patrimoine. |
-| Autonomie et résilience | Agriculture, robotique appliquée, énergie et transmission des connaissances. |
+| **E*NKI** | Orchestrateur agentique souverain : identité portable, mémoire, compétences et gouvernance. |
+| **N*ABU** | Recherche sur les agents financiers autonomes, la simulation et les contrôles de risque indépendants du LLM. |
+| **CORE** | Recherche sur la continuité d'une persona entre différents corps robotiques. |
+| **A*SARI** | Ingénierie robotique, simulation et expérimentation de machines. |
+| **U*TTU** | Écosystème agentique de création audiovisuelle, de l'idée à la production. |
+| **PROJECT SEED** | Atlas de connaissances et projet de recherche sur l'autonomie, l'agriculture et la résilience technologique. |
+| **AETERNUM** | Recherche sur la transmission du patrimoine numérique et la propriété souveraine. |
+| **MADE IN.** | Concept de marketplace pour créateurs et traçabilité des œuvres. |
+| **λP⊙T** | Univers créatif et expérimentation autour des compagnons numériques. |
+
+Ces projets comprennent des recherches, des prototypes et des logiciels en développement. Les dépôts privés ne sont pas accessibles publiquement.
 
 ## Sélection de travaux publics
 
