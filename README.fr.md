@@ -2,7 +2,7 @@
   <img src="assets/white-rabbit.png" width="96" height="96" alt="White rabbit in profile, with a glitch across the eye">
 </p>
 <h1 align="center">E*NKI</h1>
-<p align="center"><strong>Développeur indépendant en IA et maraîcher bio en Suisse</strong></p>
+<p align="center"><strong>Builder indépendant · IA agentique · Robotique · Souveraineté technologique</strong></p>
 <p align="center">
   <a href="https://e-nki.ch/">e-nki.ch</a> ·
   <a href="portfolio/README.md">Projets (EN)</a> ·
@@ -11,24 +11,32 @@
   <a href="README.md">English</a>
 </p>
 
-Moi, c’est JD. Dès les débuts de [Hermes Agent](https://github.com/NousResearch/hermes-agent) de Nous Research, je le faisais tourner en local sur un Steam Deck. Depuis mes serres, je lui envoyais mes consignes sur Telegram. Mon téléphone est ensuite devenu mon principal outil de développement.
+Je suis JD, développeur indépendant né en 1993 et maraîcher bio en Suisse. Je construis des systèmes à l'intersection de l'intelligence artificielle, de la robotique, de la création numérique et des infrastructures décentralisées.
 
-## [E\*NKI Avatar](https://github.com/eNudimmud/E-NKI-AVATAR#documentation-en-français) pour Hermes
+Hermes Agent de Nous Research est au cœur de mes expérimentations. J'explore une IA capable de conserver son identité, sa mémoire et ses compétences indépendamment du modèle ou de l'interface qui l'héberge.
 
-J’ai développé une interface vocale pour le tableau de bord Hermes. La bouche de l’avatar suit le son que tu entends, même quand le texte arrive en avance. Le navigateur combine cinq portraits en local avec WebGL.
+## Axes de développement
 
-<p align="center">
-  <a href="https://github.com/eNudimmud/E-NKI-AVATAR#documentation-en-français"><img src="https://raw.githubusercontent.com/eNudimmud/E-NKI-AVATAR/7d5b091a586e8c00a4834de01a2bc948da6c241e/docs/images/hermes-dashboard.webp" width="600" alt="Le lapin blanc E*NKI avec les commandes vocales et la saisie de texte du plugin Hermes"></a><br>
-  <sub>Capture locale · session simulée · <a href="https://github.com/eNudimmud/E-NKI-AVATAR#architecture-hermes">Fonctionnement</a></sub>
-</p>
+| Domaine | Travaux et recherches |
+| --- | --- |
+| IA agentique | Orchestration multi-agents, MCP, mémoire persistante, compétences réutilisables et exécution locale. |
+| Sûreté des agents | Autorisations explicites, validation humaine, auditabilité et garde-fous indépendants du LLM. |
+| Robotique | Identités agentiques portables, simulation, interfaces physiques et robotique polyvalente. |
+| Création numérique | Pipelines image, vidéo et 3D, storyboard et automatisation créative. |
+| Infrastructures décentralisées | Solana, vérification indépendante, propriété numérique et transmission du patrimoine. |
+| Autonomie et résilience | Agriculture, robotique appliquée, énergie et transmission des connaissances. |
 
-## Trois autres projets
+## Sélection de travaux publics
 
-- **[E\*NKI Engine](https://github.com/eNudimmud/E-NKI-Engine)** · Que se passe-t-il si un agent tente un envoi sans validation humaine ? [Voir le test](https://github.com/eNudimmud/E-NKI-Engine/blob/b5a2d49380a87a0f8c20dcaf4a3df1a0f90fa7f2/test/barrier.test.ts#L47-L58).
-- **[Blender Cloud Agent](https://github.com/eNudimmud/Blender-Cloud-Agent)** · Créer une scène sur téléphone, vérifier les modifications et lancer le rendu sur serveur. [Voir l’interface mobile](https://github.com/eNudimmud/Blender-Cloud-Agent/blob/main/docs/images/android-workspace.webp).
-- **[StreamProof](https://github.com/eNudimmud/StreamProof-Verifier)** · Un total juste peut masquer deux erreurs qui se compensent. [Examiner le cas fictif de 450 CHF](https://github.com/eNudimmud/StreamProof-Verifier/blob/main/StreamProof-Exercice.pdf).
+- [E*NKI Engine](https://github.com/eNudimmud/E-NKI-Engine) — orchestration agentique souveraine et contrôles d'exécution.
+- [U*TTU Studio](https://github.com/eNudimmud/U-TTU-Studio) — environnement de création audiovisuelle assistée par IA.
+- [Blender Cloud Agent](https://github.com/eNudimmud/Blender-Cloud-Agent) — interface agentique pour la création 3D à distance.
+- [StreamProof](https://github.com/eNudimmud/StreamProof-Verifier) — vérification reproductible de données.
+- [Agent Skills](https://github.com/eNudimmud/agent-skills) — dépôt de compétences agentiques.
 
-[Projets par thème (EN)](portfolio/README.md) · [Cinq choix techniques expliqués (EN)](portfolio/engineering.md)
+Une partie de mes travaux de recherche et prototypes reste privée. Les axes ci-dessus incluent des projets à différents stades de maturité.
+
+[Portfolio (EN)](portfolio/README.md) · [Notes techniques (EN)](portfolio/engineering.md)
 
 ## Projets et recherches que je suis
 
